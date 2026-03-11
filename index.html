@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Newkamal Bags Catalog</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/turn.js/3/turn.min.js"></script>
+</head>
+
+<body>
+
+<div id="sidebar">
+<div class="close-btn" onclick="toggleMenu()">✕</div>
+<a href="https://www.ambikabags.in">Home</a>
+<a href="https://www.ambikabags.in">About Us</a>
+<a href="https://www.ambikabags.in">Bridal Clutches</a>
+<a href="https://www.ambikabags.in">Bridal Potli</a>
+<a href="https://www.ambikabags.in">Contact Us</a>
+</div>
+
+<header class="topbar">
+<div class="menu" onclick="toggleMenu()">☰</div>
+<div class="logo">NEWKAMAL BAGS</div>
+<a class="home" href="https://www.ambikabags.in">🏠</a>
+</header>
+
+<div class="book-wrapper">
+<div class="arrow left" id="prev">&#10094;</div>
+
+<div id="flipbook">
+<div class="page"><img src="images/cover.jpg"></div>
+<div class="page"><img src="images/page1.jpg"></div>
+<div class="page"><img src="images/page2.jpg"></div>
+<div class="page"><img src="images/page3.jpg"></div>
+<div class="page"><img src="images/page4.jpg"></div>
+<div class="page"><img src="images/page5.jpg"></div>
+</div>
+
+<div class="arrow right" id="next">&#10095;</div>
+</div>
+
+<div class="product-bar">
+<div class="price-btn">₹2,499</div>
+<a href="https://wa.me/917666699788" class="whatsapp-btn">WhatsApp</a>
+<a href="https://www.ambikabags.in" class="buy-btn">BUY NOW</a>
+</div>
+
+<div class="page-number">Page <span id="pageNum">1</span></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
